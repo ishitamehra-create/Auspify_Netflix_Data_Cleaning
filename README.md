@@ -150,7 +150,7 @@ Task_1_Netflix_Cleaning/
 **1. Clone the repository**
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/ishitamehra-create/Auspify_Netflix_Data_Cleaning
 ```
 
 **2. Navigate to the project directory**
